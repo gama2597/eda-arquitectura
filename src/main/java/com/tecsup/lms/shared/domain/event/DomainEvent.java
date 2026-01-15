@@ -1,11 +1,13 @@
 package com.tecsup.lms.shared.domain.event;
 
 import lombok.Getter;
+import lombok.ToString;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
 
 @Getter
+@ToString
 public class DomainEvent {
 
     private final String eventId;
